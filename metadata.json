@@ -1,0 +1,8 @@
+{
+  "name": "TenoDrive",
+  "description": "Bilingual (Arabic/English) motorcycle-only ride-hailing Android app (Small <=50cc & Large >50cc motorcycles) with cash-to-driver payments, 12% driver credit ledger, class-specific document verification, live tracking, and safety center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

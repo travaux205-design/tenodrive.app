@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Za2zo2a" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.Za2zo2a.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#142020</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Za2zo2a</item>
+    </style>
+</resources>
